@@ -1,6 +1,6 @@
 # Hi, I’m Khang-Trang Hoang Jamieson 👋
 
-Graduate student in Statistical Practice at Boston University with a background in health sciences and applied statistical modeling. I am interested in using data, statistics, and computation to solve real-world problems in healthcare, biology, and public policy.
+Graduate student in Statistical Practice at Boston University with a background in health sciences and applied statistical modeling. I am interested in using data, statistics, and computation to solve real-world problems in healthcare and public policy.
 
 ## Interests
 - Applied statistics & statistical modeling
