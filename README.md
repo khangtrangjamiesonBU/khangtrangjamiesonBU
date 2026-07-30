@@ -5,7 +5,7 @@ Graduate student in Statistical Practice at Boston University with a background 
 ## Interests
 - Applied statistics & statistical modeling
 - Healthcare & biomedical data
-- Reproducible research (R, Python, SQL)
+- Reproducible research (R, SAS, Python, SQL)
 - Translating data into actionable insights
 
 ## Skills
