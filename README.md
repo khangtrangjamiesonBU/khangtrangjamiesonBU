@@ -28,4 +28,4 @@ Graduate student in Statistical Practice at Boston University with a background 
 
 ## Contact
 - LinkedIn: https://www.linkedin.com/in/khangtrangjamieson/
-- Email: khangtrang.nina@gmail.com
+- Email: khangtrangjamieson@gmail.com
